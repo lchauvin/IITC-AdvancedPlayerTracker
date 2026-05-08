@@ -10,6 +10,10 @@
 // @match http://www.ingress.com/intel*
 // @include https://www.ingress.com/intel*
 // @match https://www.ingress.com/intel*
+// @include http://intel.ingress.com/*
+// @match http://intel.ingress.com/*
+// @include https://intel.ingress.com/*
+// @match https://intel.ingress.com/*
 // @grant none
 // ==/UserScript==
 
